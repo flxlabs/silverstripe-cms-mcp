@@ -17,6 +17,7 @@ SilverStripe\Core\Injector\Injector:
         - '%$FLXLabs\CmsMcp\Tools\RollbackRecordTool'
         - '%$FLXLabs\CmsMcp\Tools\RecordStatusTool'
         - '%$FLXLabs\CmsMcp\Tools\CreateRecordTool'
+        - '%$FLXLabs\CmsMcp\Tools\AddManyManyTool'
         - '%$FLXLabs\CmsMcp\Tools\RemoveManyManyTool'
         - '%$FLXLabs\CmsMcp\Tools\AddManyManyFilesTool'
         - '%$FLXLabs\CmsMcp\Tools\LinkFileTool'
